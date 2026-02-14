@@ -1,0 +1,7 @@
+{
+  "name": "QuickBite",
+  "description": "Premium food delivery platform with real-time order tracking and gourmet selection.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
